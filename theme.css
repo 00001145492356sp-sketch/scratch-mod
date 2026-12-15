@@ -1,0 +1,68 @@
+:root.scratch-mod-enabled {
+  --scratch-mod-accent: #8a70ff;
+  --scratch-mod-bg: #171820;
+  --scratch-mod-panel: #23242f;
+  --scratch-mod-panel-2: #2d2f3d;
+  --scratch-mod-text: #f4f4fa;
+  --scratch-mod-muted: #b7b7c7;
+}
+
+:root.scratch-mod-enabled body {
+  background: var(--scratch-mod-bg) !important;
+  color: var(--scratch-mod-text) !important;
+}
+
+:root.scratch-mod-enabled [class*="box"],
+:root.scratch-mod-enabled [class*="card"],
+:root.scratch-mod-enabled [class*="modal"],
+:root.scratch-mod-enabled [class*="menu"],
+:root.scratch-mod-enabled [class*="panel"] {
+  background-color: var(--scratch-mod-panel) !important;
+  color: var(--scratch-mod-text) !important;
+  border-color: #3b3d4b !important;
+}
+
+:root.scratch-mod-enabled [class*="header"],
+:root.scratch-mod-enabled [class*="navigation"] {
+  background: #1d1e28 !important;
+  box-shadow: 0 2px 12px rgb(0 0 0 / 35%) !important;
+}
+
+:root.scratch-mod-enabled [class*="button"]:focus-visible,
+:root.scratch-mod-enabled a:focus-visible,
+:root.scratch-mod-enabled input:focus-visible,
+:root.scratch-mod-enabled textarea:focus-visible {
+  outline: 3px solid var(--scratch-mod-accent) !important;
+  outline-offset: 2px;
+}
+
+:root.scratch-mod-enabled a,
+:root.scratch-mod-enabled [class*="link"] {
+  color: var(--scratch-mod-accent) !important;
+}
+
+:root.scratch-mod-enabled input,
+:root.scratch-mod-enabled textarea,
+:root.scratch-mod-enabled select {
+  background: var(--scratch-mod-panel-2) !important;
+  color: var(--scratch-mod-text) !important;
+  border-color: #464958 !important;
+}
+
+:root.scratch-mod-enabled [class*="thumbnail"],
+:root.scratch-mod-enabled [class*="sprite"],
+:root.scratch-mod-enabled [class*="avatar"] {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+:root.scratch-mod-enabled [class*="button"],
+:root.scratch-mod-enabled button {
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+:root.scratch-mod-enabled [class*="button"]:hover,
+:root.scratch-mod-enabled button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgb(0 0 0 / 25%);
+}

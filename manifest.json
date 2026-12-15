@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Scratch Mod",
+  "description": "Tema escuro e melhorias visuais para o Scratch.",
+  "version": "1.0.0",
+  "permissions": ["storage"],
+  "host_permissions": ["https://scratch.mit.edu/*"],
+  "action": {
+    "default_title": "Scratch Mod",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://scratch.mit.edu/*"],
+      "js": ["content.js"],
+      "css": ["theme.css"],
+      "run_at": "document_start"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#7c6cf1">
+    <meta name="description" content="Scratch Mod - tema escuro e melhorias visuais para o Scratch.">
+    <title>Scratch Mod</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="background-orb orb-one"></div>
+    <div class="background-orb orb-two"></div>
+
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Página inicial do Scratch Mod">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>Scratch Mod</span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="#recursos">Recursos</a>
+        <a href="#instalar">Instalar</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">Uma nova forma de criar</span>
+          <h1>Seu Scratch,<br><em>mais incrível.</em></h1>
+          <p>Ative o tema escuro, personalize a interface e use uma experiência visual criada para projetos mais claros e focados.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#instalar">Instalar extensão</a>
+            <button class="button button-secondary" id="preview-toggle" type="button" aria-pressed="false">
+              Ver tema escuro
+            </button>
+          </div>
+        </div>
+
+        <div class="preview-card" id="preview" aria-label="Prévia do tema">
+          <div class="preview-toolbar">
+            <div class="preview-dots"><i></i><i></i><i></i></div>
+            <span>Projeto incrível</span>
+          </div>
+          <div class="preview-workspace">
+            <aside class="preview-palette">
+              <b></b><b></b><b></b><b></b><b></b>
+            </aside>
+            <div class="preview-stage">
+              <div class="preview-actor"><span></span></div>
+              <div class="preview-controls"><i></i><i></i><i></i></div>
+            </div>
+            <aside class="preview-code">
+              <div class="code-line line-yellow"></div>
+              <div class="code-line line-blue"></div>
+              <div class="code-line line-purple"></div>
+              <div class="code-line line-green"></div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="features" id="recursos">
+        <article>
+          <span class="feature-icon">◐</span>
+          <h2>Tema escuro</h2>
+          <p>Mais conforto visual para criar por muitas horas.</p>
+        </article>
+        <article>
+          <span class="feature-icon">✦</span>
+          <h2>Personalização</h2>
+          <p>Escolha sua cor de destaque favorita.</p>
+        </article>
+        <article>
+          <span class="feature-icon">✓</span>
+          <h2>Privacidade</h2>
+          <p>Funciona apenas no Scratch e não coleta dados.</p>
+        </article>
+      </section>
+
+      <section class="customizer" id="instalar">
+        <div>
+          <span class="eyebrow">Personalize</span>
+          <h2>Escolha seu estilo</h2>
+        </div>
+        <label>
+          <span>Cor de destaque</span>
+          <input id="accent" type="color" value="#8a70ff">
+        </label>
+        <label class="switch-label">
+          <span>Tema escuro</span>
+          <input id="enabled" type="checkbox" checked>
+        </label>
+        <a class="button button-primary" href="scratch-mod.zip" download>Baixar extensão</a>
+      </section>
+    </main>
+
+    <footer>
+      <span>Scratch Mod</span>
+      <span>Projeto independente — não afiliado ao Scratch Foundation.</span>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
