@@ -1,0 +1,35 @@
+name: Build Scratch Mod for Windows
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "electron/**"
+      - "theme.css"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/windows-electron.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build:win
+      - name: Zip portable app
+        shell: pwsh
+        run: Compress-Archive -Path dist/ScratchMod/* -DestinationPath dist/ScratchMod-windows-x64.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ScratchMod-windows-x64
+          path: dist/ScratchMod-windows-x64.zip
+          if-no-files-found: error

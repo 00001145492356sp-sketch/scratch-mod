@@ -1,0 +1,15 @@
+{
+  "name": "scratch-mod",
+  "version": "1.0.0",
+  "description": "Scratch with a customizable dark theme in an Electron desktop app.",
+  "main": "electron/main.js",
+  "scripts": {
+    "install:electron": "node node_modules/electron/install.js",
+    "start": "npm run install:electron && electron .",
+    "test": "node --test",
+    "build:win": "npm run install:electron && node electron/package-windows.js"
+  },
+  "devDependencies": {
+    "electron": "45.7.0"
+  }
+}
